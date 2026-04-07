@@ -1,0 +1,21 @@
+<body>
+
+<div class="container">
+    <h1>🎧 Music Studio</h1>
+
+    <input type="text" id="artist" placeholder="Artist name">
+    <input type="text" id="music" placeholder="Paste MP3 URL" oninput="loadPreview()">
+    <input type="text" id="cover" placeholder="Paste image URL">
+
+    <div class="player" id="playerBox" style="display:none;">
+        <audio id="audioPlayer" controls></audio>
+    </div>
+
+    <button onclick="upload()">Make Public 🚀</button>
+
+    <p id="status"></p>
+</div>
+
+<script type="module" src="private.js"></script>
+
+</body>
